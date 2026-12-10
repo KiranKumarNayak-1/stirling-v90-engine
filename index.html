@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V90 Stirling Engine – Design, Analysis &amp; Verification | Kiran Kumar Nayak</title>
+<meta name="description" content="Complete mechanical design project: V90 alpha-type Stirling engine with thermodynamics, dynamics, fatigue design, Monte-Carlo reliability and parametric 3D CAD.">
+<style>
+:root{--bg:#ffffff;--fg:#1b2430;--muted:#5b6776;--card:#f3f6fa;--line:#d9e1ea;--accent:#1f5fae;--accent2:#0f3d75}
+@media (prefers-color-scheme:dark){:root{--bg:#0e141b;--fg:#e6edf5;--muted:#9aa8b8;--card:#16202b;--line:#263445;--accent:#5aa2ff;--accent2:#8bbcff}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg);line-height:1.6}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{padding:48px 0 24px;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(1.7rem,4vw,2.6rem);margin:0 0 8px;line-height:1.2}
+.sub{color:var(--muted);font-size:1.05rem;margin:0 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;border:1px solid var(--accent);color:var(--accent);text-decoration:none;font-weight:600}
+.btn.primary{background:var(--accent);color:#fff}
+.btn:hover{opacity:.85}
+section{padding:30px 0;border-bottom:1px solid var(--line)}
+h2{margin:0 0 14px;font-size:1.4rem;color:var(--accent2)}
+img{max-width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.stat b{display:block;font-size:1.6rem;color:var(--accent)}
+.stat span{color:var(--muted);font-size:.92rem}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+table{border-collapse:collapse;width:100%;font-size:.95rem;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left}
+th{background:var(--card)}
+iframe{width:100%;height:700px;border:1px solid var(--line);border-radius:10px;background:#fff}
+footer{padding:28px 0 50px;color:var(--muted);font-size:.92rem}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>V90 Alpha-Type Stirling Engine</h1>
+  <p class="sub">Thermodynamic cycle analysis &rarr; slider-crank dynamics &rarr; balancing &rarr; fatigue design &rarr; Monte-Carlo reliability &rarr; parametric 3-D CAD. Fully reproducible, with 19 verification tests.</p>
+  <p class="sub"><b>Kiran Kumar Nayak</b> &middot; Mechanical Engineering</p>
+  <div class="btns">
+    <a class="btn primary" href="paper/Stirling_V90_Design_Paper.pdf">📄 Read the paper (PDF)</a>
+    <a class="btn" href="https://github.com/KiranKumarNayak-1/stirling-v90-engine">GitHub repository</a>
+    <a class="btn" href="https://github.com/KiranKumarNayak-1/stirling-v90-engine/blob/main/cad/stirling_v90_assembly.stl">🧊 3-D model (rotate)</a>
+  </div>
+</div></header>
+
+<div class="wrap">
+<section>
+  <h2>Assembly model</h2>
+  <img src="results/figures/00_assembly_render.png" alt="Rendered 3D assembly of the V90 Stirling engine">
+  <p class="sub">Generated directly from the parameter file: crank with counterweights, connecting rods, pistons, finned cooler cylinder, regenerator loop and flywheel.</p>
+</section>
+
+<section>
+  <h2>Headline results</h2>
+  <div class="grid">
+    <div class="stat"><b>55.9 J</b><span>Indicated work per cycle (Schmidt, exact kinematics)</span></div>
+    <div class="stat"><b>≈190 W</b><span>Shaft power at 600 rpm (Beale check: 170 W)</span></div>
+    <div class="stat"><b>76 → 11 N</b><span>Shaking force with counterweight</span></div>
+    <div class="stat"><b>n = 4.6</b><span>Governing fatigue safety factor (main journal)</span></div>
+    <div class="stat"><b>0 / 50 000</b><span>Failures in Monte-Carlo reliability run</span></div>
+    <div class="stat"><b>19 / 19</b><span>Verification tests passing</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Engine in motion</h2>
+  <img src="results/figures/engine_animation.gif" alt="Animation of the V90 mechanism with p-V diagram and torque curve">
+</section>
+
+<section>
+  <h2>Analysis figures</h2>
+  <div class="two">
+    <img src="results/figures/01_thermo.png" alt="Volumes, pressure and p-V loops">
+    <img src="results/figures/03_torque_flywheel.png" alt="Torque and flywheel energy">
+    <img src="results/figures/04_balancing.png" alt="Shaking force balancing">
+    <img src="results/figures/05_speed_sweep.png" alt="Power and vibration vs speed">
+    <img src="results/figures/06_design_space.png" alt="Design-space exploration">
+    <img src="results/figures/08_safety_factors.png" alt="Safety factors">
+  </div>
+</section>
+
+<section>
+  <h2>How it is verified</h2>
+  <table>
+    <tr><th>Check</th><th>Route A</th><th>Route B</th></tr>
+    <tr><td>Cycle work</td><td>Numerical ∮p dV</td><td>Schmidt closed form</td></tr>
+    <tr><td>Mean torque</td><td>Virtual work (mechanics)</td><td>W/2π (thermodynamics)</td></tr>
+    <tr><td>2nd-order shaking force</td><td>Numerical residual</td><td>√2·m·r·λ·ω²</td></tr>
+    <tr><td>Power</td><td>Derated Schmidt</td><td>Beale correlation</td></tr>
+    <tr><td>Masses</td><td>Assumed in dynamics</td><td>CAD volume × density</td></tr>
+  </table>
+  <p class="sub">Limitations: Schmidt is an isothermal ideal model, so absolute power uses a 0.40 derating factor. Material and bearing data are typical handbook values. Details are in the paper.</p>
+</section>
+
+<section>
+  <h2>Paper (embedded)</h2>
+  <iframe src="paper/Stirling_V90_Design_Paper.pdf" title="Design paper PDF"></iframe>
+  <p class="sub">If the viewer is blank on your device, <a href="paper/Stirling_V90_Design_Paper.pdf">open the PDF directly</a>.</p>
+</section>
+</div>
+
+<footer><div class="wrap">
+  © 2026 Kiran Kumar Nayak &middot; MIT License &middot;
+  <a href="https://github.com/KiranKumarNayak-1">GitHub profile</a>
+</div></footer>
+</body>
+</html>
