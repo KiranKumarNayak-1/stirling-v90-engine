@@ -1,0 +1,138 @@
+{
+  "crank_pin": {
+    "count": 1,
+    "volume_cm3": 22.10382749531242,
+    "mass_kg": 0.1735150458382025,
+    "triangles": 192
+  },
+  "crank_web": {
+    "count": 2,
+    "volume_cm3": 45.10985203124982,
+    "mass_kg": 0.35411233844531115,
+    "triangles": 384
+  },
+  "main_journal_L": {
+    "count": 1,
+    "volume_cm3": 30.347339691161995,
+    "mass_kg": 0.23822661657562166,
+    "triangles": 192
+  },
+  "main_journal_R": {
+    "count": 1,
+    "volume_cm3": 37.19996478271471,
+    "mass_kg": 0.2920197235443105,
+    "triangles": 192
+  },
+  "counterweight": {
+    "count": 2,
+    "volume_cm3": 49.03183635668576,
+    "mass_kg": 0.3848999153999832,
+    "triangles": 200
+  },
+  "cylinder": {
+    "count": 2,
+    "volume_cm3": 96.55043799485244,
+    "mass_kg": 0.7724035039588195,
+    "triangles": 768
+  },
+  "cylinder_head": {
+    "count": 2,
+    "volume_cm3": 75.05151631699192,
+    "mass_kg": 0.6004121305359355,
+    "triangles": 384
+  },
+  "piston": {
+    "count": 2,
+    "volume_cm3": 165.7956224093549,
+    "mass_kg": 0.44764818050525823,
+    "triangles": 384
+  },
+  "wrist_pin": {
+    "count": 2,
+    "volume_cm3": 3.7591543359374855,
+    "mass_kg": 0.02950936153710926,
+    "triangles": 384
+  },
+  "rod_big_end": {
+    "count": 2,
+    "volume_cm3": 14.9133170815312,
+    "mass_kg": 0.11706953909001992,
+    "triangles": 768
+  },
+  "rod_small_end": {
+    "count": 2,
+    "volume_cm3": 4.056879359343736,
+    "mass_kg": 0.031846502970848324,
+    "triangles": 768
+  },
+  "rod_shank": {
+    "count": 2,
+    "volume_cm3": 7.317820440624972,
+    "mass_kg": 0.05744489045890603,
+    "triangles": 384
+  },
+  "cooling_fin": {
+    "count": 12,
+    "volume_cm3": 63.15379284374992,
+    "mass_kg": 0.1705152406781248,
+    "triangles": 4608
+  },
+  "heater_pipe": {
+    "count": 1,
+    "volume_cm3": 5.819691014683536,
+    "mass_kg": 0.04655752811746829,
+    "triangles": 384
+  },
+  "transfer_pipe": {
+    "count": 1,
+    "volume_cm3": 38.86109128621258,
+    "mass_kg": 0.3108887302897006,
+    "triangles": 384
+  },
+  "cooler_pipe": {
+    "count": 1,
+    "volume_cm3": 6.642006025669858,
+    "mass_kg": 0.05313604820535886,
+    "triangles": 384
+  },
+  "regenerator_can": {
+    "count": 1,
+    "volume_cm3": 71.87747444297884,
+    "mass_kg": 0.5750197955438306,
+    "triangles": 192
+  },
+  "end_plate_front": {
+    "count": 1,
+    "volume_cm3": 198.08237247499926,
+    "mass_kg": 0.534822405682498,
+    "triangles": 384
+  },
+  "bearing": {
+    "count": 2,
+    "volume_cm3": 48.84551165258772,
+    "mass_kg": 0.3834372664728136,
+    "triangles": 768
+  },
+  "end_plate_rear": {
+    "count": 1,
+    "volume_cm3": 198.08237247499935,
+    "mass_kg": 0.5348224056824982,
+    "triangles": 384
+  },
+  "base_plate": {
+    "count": 1,
+    "volume_cm3": 623.2,
+    "mass_kg": 1.6826400000000001,
+    "triangles": 16
+  },
+  "flywheel": {
+    "count": 1,
+    "volume_cm3": 1025.3943722343724,
+    "mass_kg": 7.3828394800874815,
+    "triangles": 768
+  },
+  "_total": {
+    "mass_kg": 15.1737866496201,
+    "triangles": 13272
+  }
+}
